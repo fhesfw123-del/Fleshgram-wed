@@ -1,0 +1,1043 @@
+diff --git a/index.html b/index.html
+index 5203497..324b0e8 100644
+--- a/index.html
++++ b/index.html
+@@ -239,7 +239,7 @@
+           <path d="M0.5 0C0.776148 0 1 0.223852 1 0.5 1 0.776148 0.776148 1 0.5 1 0.419148 1 0.342778 0.980778 0.275185 0.946704 0.407333 0.84263 0.492185 0.681222 0.492185 0.5 0.492185 0.318741 0.407333 0.157333 0.275185 0.053259 0.342778 0.019185 0.419148 0 0.5 0Z" />
+         </clipPath>
+         <path id="message-tail" d="M1.00002881,1.03679295e-14 L7,0 L7,17 C6.8069969,14.1607017 6.12380234,11.2332513 4.95041634,8.21764872 C4.04604748,5.89342034 2.50413132,3.73337411 0.324667862,1.73751004 L0.324652538,1.73752677 C-0.0826597201,1.36452676 -0.110475289,0.731958677 0.262524727,0.324646419 C0.451952959,0.117792698 0.719544377,1.0985861e-14 1.00002881,1.04360964e-14 Z" />
+-        <path id="logo" fill-rule="evenodd" d="M80,0 C124.18278,0 160,35.81722 160,80 C160,124.18278 124.18278,160 80,160 C35.81722,160 0,124.18278 0,80 C0,35.81722 35.81722,0 80,0 Z M114.262551,46.4516129 L114.123923,46.4516129 C111.089589,46.5056249 106.482806,48.0771432 85.1289541,56.93769 L81.4133571,58.4849956 C72.8664779,62.0684477 57.2607933,68.7965125 34.5963033,78.66919 C30.6591745,80.2345564 28.5967328,81.765936 28.4089783,83.2633288 C28.0626453,86.0254269 31.8703852,86.959903 36.7890378,88.5302703 L38.2642674,89.0045258 C42.3926354,90.314406 47.5534685,91.7248852 50.3250916,91.7847532 C52.9151948,91.8407003 55.7944784,90.8162976 58.9629426,88.7115451 L70.5121776,80.9327422 C85.6657026,70.7535853 93.6285785,65.5352892 94.4008055,65.277854 L94.6777873,65.216416 C95.1594319,65.1213105 95.7366278,65.0717596 96.1481181,65.4374337 C96.6344248,65.8695939 96.5866185,66.6880224 96.5351057,66.9075859 C96.127514,68.6448691 75.2839361,87.6143392 73.6629144,89.2417998 L73.312196,89.6016896 C68.7645143,94.2254793 63.9030972,97.1721503 71.5637945,102.355193 L73.3593638,103.544598 C79.0660342,107.334968 82.9483395,110.083813 88.8107882,113.958377 L90.3875424,114.996094 C95.0654739,118.061953 98.7330313,121.697601 103.562866,121.253237 C105.740839,121.052855 107.989107,119.042224 109.175465,113.09692 L109.246762,112.727987 C112.002037,98.0012935 117.417883,66.09303 118.669527,52.9443975 C118.779187,51.7924073 118.641237,50.318088 118.530455,49.6708963 L118.474159,49.3781963 C118.341081,48.7651315 118.067967,48.0040758 117.346762,47.4189793 C116.412565,46.6610871 115.002114,46.4638844 114.262551,46.4516129 Z"/>
++        <path id="logo" fill-rule="evenodd" d="M80,0 C124.18278,0 160,35.81722 160,80 C160,124.18278 124.18278,160 80,160 C35.81722,160 0,124.18278 0,80 C0,35.81722 35.81722,0 80,0 Z M52,40 L114,40 L114,58 L74,58 L74,71 L106,71 L106,88 L74,88 L74,120 L52,120 Z"/>
+         <path id="poll-line" d="M4.47,5.33v13.6c0,4.97,4.03,9,9,9h458.16"/>
+         <path id="check" fill="none" d="M 4.7071 12.2929 l 5 5 c 0.3905 0.3905 1.0237 0.3905 1.4142 0 l 11 -11" />
+         <path id="checkbox-cross" d="M 4 4 L 20 20 M 20 4 L 4 20" fill="none" stroke-linecap="round"/>
+diff --git a/public/site.webmanifest b/public/site.webmanifest
+index d1a88ff..01da1a7 100644
+--- a/public/site.webmanifest
++++ b/public/site.webmanifest
+@@ -1,6 +1,6 @@
+ {
+-    "name": "Telegram Web",
+-    "short_name": "Telegram Web",
++    "name": "Fleshgram",
++    "short_name": "Fleshgram",
+     "id": "/k/",
+     "start_url": "./",
+     "scope": "./",
+@@ -14,7 +14,7 @@
+             "origin": "https://telegram.me"
+         }
+     ],
+-    "description": "Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.",
++    "description": "Fleshgram: быстрый и удобный мессенджер.",
+     "icons": [
+         {
+             "src": "assets/img/android-chrome-36x36.png?v=jw3mK7G9Ry",
+@@ -81,7 +81,7 @@
+             }]
+         }
+     },
+-    "theme_color": "#fffffe",
++    "theme_color": "#8a4fff",
+     "background_color": "#ffffff",
+     "display": "standalone",
+     "gcm_sender_id": "122867383838"
+diff --git a/public/site_apple.webmanifest b/public/site_apple.webmanifest
+index 137f1e2..5cf193b 100644
+--- a/public/site_apple.webmanifest
++++ b/public/site_apple.webmanifest
+@@ -1,6 +1,6 @@
+ {
+-    "name": "Telegram Web",
+-    "short_name": "Telegram Web",
++    "name": "Fleshgram",
++    "short_name": "Fleshgram",
+     "id": "/k/",
+     "start_url": "./",
+     "scope": "./",
+@@ -14,7 +14,7 @@
+             "origin": "https://telegram.me"
+         }
+     ],
+-    "description": "Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.",
++    "description": "Fleshgram: быстрый и удобный мессенджер.",
+     "icons": [
+         {
+             "src": "assets/img/icon_square_192.png?v=jw3mK7G9Ry",
+@@ -51,7 +51,7 @@
+             }]
+         }
+     },
+-    "theme_color": "#fffffe",
++    "theme_color": "#8a4fff",
+     "background_color": "#ffffff",
+     "display": "standalone",
+     "gcm_sender_id": "122867383838"
+diff --git a/src/components/generateTitleIcons.ts b/src/components/generateTitleIcons.ts
+index d30c864..3db0721 100644
+--- a/src/components/generateTitleIcons.ts
++++ b/src/components/generateTitleIcons.ts
+@@ -6,6 +6,7 @@ import rootScope from '@lib/rootScope';
+ import generateFakeIcon from '@components/generateFakeIcon';
+ import generatePremiumIcon from '@components/generatePremiumIcon';
+ import generateVerifiedIcon from '@components/generateVerifiedIcon';
++import {getBadge} from '@lib/fleshgram/api';
+ import {wrapAdaptiveCustomEmoji} from '@components/wrappers/customEmojiSimple';
+ import wrapEmojiStatus from '@components/wrappers/emojiStatus';
+ import {hotReloadGuard} from '@lib/solidjs/hotReloadGuardProvider';
+@@ -104,6 +105,15 @@ export default async function generateTitleIcons({
+     elements.push(generateVerifiedIcon());
+   }
+ 
++  const fleshgramBadge = getBadge(peerId);
++  if(fleshgramBadge) {
++    const icon = generateVerifiedIcon();
++    icon.classList.add('fleshgram-badge');
++    icon.style.setProperty('--fleshgram-color', fleshgramBadge.color);
++    icon.title = fleshgramBadge.label ? `${fleshgramBadge.label}. Значок выдан в Fleshgram` : 'Значок выдан в Fleshgram';
++    elements.push(icon);
++  }
++
+   if(peer?._ === 'channel' && peer.pFlags?.monoforum && !noDirectMessagesBadge) {
+     const span = document.createElement('span');
+     span.append(i18n('ChannelDirectMessages.Badge'));
+diff --git a/src/components/sidebarLeft/tabs/fleshgram.tsx b/src/components/sidebarLeft/tabs/fleshgram.tsx
+new file mode 100644
+index 0000000..afd7f66
+--- /dev/null
++++ b/src/components/sidebarLeft/tabs/fleshgram.tsx
+@@ -0,0 +1,371 @@
++import {createSignal, For, Show, onMount, onCleanup} from 'solid-js';
++import Section from '@components/section';
++import rootScope from '@lib/rootScope';
++import {StickerTsx} from '@components/wrappers/sticker';
++import {toast} from '@components/toast';
++import {MyDocument} from '@appManagers/appDocsManager';
++import {
++  BOT_USERNAME, DISCLAIMER, FleshgramGift, createGift, deleteGift, isLoggedIn, loadGifts, loadMine, login,
++  logout, getSessionUserId, serverMessage, setColor, getBadge, refreshBadges, loadStats, FleshgramStats
++} from '@lib/fleshgram/api';
++
++const PRESETS = ['#8A5CF6', '#3390EC', '#E5484D', '#30A46C', '#F5A524', '#EC4899'];
++
++const box = 'padding:12px 16px;display:flex;flex-direction:column;gap:10px;';
++const inputStyle = 'padding:10px 12px;border-radius:10px;border:1px solid var(--border-color,#8885);background:var(--surface-color,transparent);color:inherit;font-size:16px;width:100%;box-sizing:border-box;';
++const btnStyle = 'padding:11px 14px;border-radius:10px;border:0;background:var(--primary-color);color:#fff;font-size:15px;font-weight:500;cursor:pointer;';
++const gridStyle = 'display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px;max-height:260px;overflow-y:auto;';
++
++const hex = (n: number) => '#' + (n & 0xffffff).toString(16).padStart(6, '0');
++
++type Attrs = {models: any[], backdrops: any[], patterns: any[]};
++
++function Meter(props: {label: string, value: number, total: number, color?: string}) {
++  const pct = () => props.total > 0 ? Math.min(100, Math.round(props.value / props.total * 100)) : 0;
++  return (
++    <div>
++      <div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px">
++        <span>{props.label}</span><b>{props.value}</b>
++      </div>
++      <div style="height:10px;border-radius:5px;background:var(--surface-color,#8882);overflow:hidden">
++        <div style={`height:100%;width:${pct()}%;background:${props.color || 'var(--primary-color)'};border-radius:5px;transition:width .6s ease`} />
++      </div>
++    </div>
++  );
++}
++
++function Choice(props: {selected?: boolean, onClick: () => void, name: string, sticker?: MyDocument, color?: string}) {
++  return (
++    <div
++      onClick={props.onClick}
++      style={`cursor:pointer;border-radius:12px;padding:6px 4px;text-align:center;font-size:12px;border:2px solid ${props.selected ? 'var(--primary-color)' : 'transparent'};background:var(--surface-color,#8881);`}
++    >
++      <Show when={props.sticker}>
++        <div style="display:flex;justify-content:center"><StickerTsx sticker={props.sticker} width={48} height={48} autoStyle /></div>
++      </Show>
++      <Show when={props.color}>
++        <div style={`width:40px;height:40px;border-radius:50%;margin:0 auto;background:${props.color}`} />
++      </Show>
++      <div style="margin-top:4px;word-break:break-word">{props.name}</div>
++    </div>
++  );
++}
++
++const FleshgramTab = () => {
++  const [logged, setLogged] = createSignal(isLoggedIn());
++  const [code, setCode] = createSignal('');
++  const [status, setStatus] = createSignal('');
++  const [busy, setBusy] = createSignal(false);
++
++  const [myBadges, setMyBadges] = createSignal<any[]>([]);
++  const [myGifts, setMyGifts] = createSignal<FleshgramGift[]>([]);
++
++  const [catalog, setCatalog] = createSignal<any[]>([]);
++  const [attrs, setAttrs] = createSignal<Attrs>();
++  const [attrsLoading, setAttrsLoading] = createSignal(false);
++  const [pickedGift, setPickedGift] = createSignal<any>();
++  const [pickedModel, setPickedModel] = createSignal<any>();
++  const [pickedBackdrop, setPickedBackdrop] = createSignal<any>();
++  const [pickedPattern, setPickedPattern] = createSignal<any>();
++  const [number, setNumber] = createSignal('');
++
++  const myId = () => +rootScope.myId;
++
++  const [stats, setStats] = createSignal<FleshgramStats>();
++  async function pollStats() {
++    const s = await loadStats();
++    if(s) setStats(s);
++  }
++
++  async function reloadGifts() {
++    setMyGifts(await loadGifts(getSessionUserId() || myId()));
++  }
++
++  async function loadAccount() {
++    const res = await loadMine();
++    if(res.status === 401) {
++      logout();
++      setLogged(false);
++      toast('Сессия закончилась, войди снова');
++      return;
++    }
++    if(res.status !== 200) {
++      setStatus(res.status === 0 ? 'Сервер не отвечает (он мог засыпать, подожди полминуты)' : 'Ошибка ' + res.status);
++      return;
++    }
++    setMyBadges(res.data?.editable || []);
++    setStatus(res.data?.editable?.length ? '' : 'Тебе пока не выдавали значков. Значки выдаёт владелец бота.');
++    reloadGifts();
++    loadCatalog();
++  }
++
++  async function loadCatalog() {
++    if(catalog().length) return;
++    try {
++      const options = await rootScope.managers.appGiftsManager.getStarGiftOptions();
++      const seen = new Set<string>();
++      const list: any[] = [];
++      for(const o of options) {
++        if(o.raw._ !== 'starGift' || !o.raw.title) continue;
++        const key = String(o.raw.id);
++        if(seen.has(key)) continue;
++        seen.add(key);
++        list.push(o);
++      }
++      setCatalog(list);
++    } catch(err) {
++      console.warn('[fleshgram] catalog', err);
++    }
++  }
++
++  async function pickGift(g: any) {
++    if(pickedGift()?.raw.id === g.raw.id) return;
++    setPickedGift(g);
++    setPickedModel(undefined);
++    setPickedBackdrop(undefined);
++    setPickedPattern(undefined);
++    setAttrs(undefined);
++    setAttrsLoading(true);
++    const wanted = g.raw.id;
++    try {
++      const res: any = await rootScope.managers.apiManager.invokeApi('payments.getStarGiftUpgradeAttributes', {gift_id: wanted});
++      if(pickedGift()?.raw.id !== wanted) return;
++      const models: any[] = [], backdrops: any[] = [], patterns: any[] = [];
++      for(const a of res.attributes as any[]) {
++        if(a._ === 'starGiftAttributeModel') {
++          if(a.pFlags?.crafted) continue;
++          a.document = await rootScope.managers.appDocsManager.saveDoc(a.document);
++          models.push(a);
++        } else if(a._ === 'starGiftAttributeBackdrop') {
++          backdrops.push(a);
++        } else if(a._ === 'starGiftAttributePattern') {
++          a.document = await rootScope.managers.appDocsManager.saveDoc(a.document);
++          patterns.push(a);
++        }
++      }
++      if(pickedGift()?.raw.id !== wanted) return;
++      setAttrs({models, backdrops, patterns});
++    } catch(err) {
++      console.warn('[fleshgram] attrs', err);
++      toast('Не удалось загрузить варианты подарка. Нажми на подарок ещё раз');
++      setPickedGift(undefined);
++    } finally {
++      setAttrsLoading(false);
++    }
++  }
++
++  async function doLogin() {
++    const value = code().trim();
++    if(!value) return;
++    setBusy(true);
++    const res = await login(value);
++    setBusy(false);
++    if(res.status === 200) {
++      setLogged(true);
++      setCode('');
++      setStatus('');
++      loadAccount();
++    } else if(res.status === 0) {
++      toast('Сервер не отвечает, попробуй через полминуты');
++    } else {
++      toast(serverMessage(res.data, 'Неверный или просроченный код'));
++    }
++  }
++
++  async function changeColor(targetId: number, value: string) {
++    const clean = value.replace('#', '').toUpperCase();
++    if(!/^[0-9A-F]{6}$/.test(clean)) {
++      toast('Цвет в формате #RRGGBB');
++      return;
++    }
++    const res = await setColor(targetId, clean);
++    toast(res.status === 200 ? 'Цвет сохранён' : serverMessage(res.data, 'Ошибка ' + res.status));
++  }
++
++  async function sendGift() {
++    const g = pickedGift(), m = pickedModel(), b = pickedBackdrop(), p = pickedPattern();
++    if(!g || !m || !b || !p) {
++      toast('Выбери подарок, модель, фон и узор');
++      return;
++    }
++    const id = getSessionUserId();
++    if(!id || id !== myId()) {
++      toast('Подарок можно выдать только себе: войди через бота с этого аккаунта');
++      return;
++    }
++    setBusy(true);
++    const res = await createGift(id, g.raw.title + '|' + m.name, b.name, p.name, number().trim());
++    setBusy(false);
++    if(res.status === 200) {
++      toast('Подарок выдан');
++      setNumber('');
++      reloadGifts();
++    } else if(res.status === 409) toast('Этот номер уже занят');
++    else if(res.status === 429) toast('Лимит подарков исчерпан');
++    else if(res.status === 401) {
++      logout();
++      setLogged(false);
++      toast('Сессия закончилась, войди снова');
++    } else toast(serverMessage(res.data, 'Ошибка ' + res.status));
++  }
++
++  async function removeGift(g: FleshgramGift) {
++    if(!confirm('Удалить подарок #' + g.number + '?')) return;
++    const res = await deleteGift(g.id);
++    if(res.status === 200 || res.status === 404) reloadGifts();
++    else toast(serverMessage(res.data, 'Ошибка ' + res.status));
++  }
++
++  onMount(() => {
++    pollStats();
++    const timer = setInterval(pollStats, 5000);
++    onCleanup(() => clearInterval(timer));
++    refreshBadges(true);
++    if(logged()) loadAccount();
++  });
++
++  return (
++    <>
++      <Section name="Сейчас в Fleshgram">
++        <div style={box}>
++          <Show when={stats()} fallback={<div style="opacity:.7">Статистика загружается…</div>}>
++            {(s) => (
++              <>
++                <Meter label="Сейчас онлайн" value={s().online} total={Math.max(s().total, 1)} color="#30a46c" />
++                <div style="font-size:13px;opacity:.7">Android {s().online_android} · Веб {s().online_web}</div>
++                <Meter label="За сутки" value={s().day} total={Math.max(s().total, 1)} />
++                <Meter label="Всего было" value={s().total} total={Math.max(s().total, 1)} color="#8885" />
++                <div style="font-size:13px;opacity:.7">Пик онлайна: {s().peak}</div>
++              </>
++            )}
++          </Show>
++        </div>
++      </Section>
++
++      <Show when={!logged()}>
++        <Section name="Вход">
++          <div style={box}>
++            <div>
++              Чтобы менять цвет значка и выдавать себе подарки, войди через бота: напиши
++              {' '}<a href={`https://t.me/${BOT_USERNAME}`} target="_blank" rel="noopener">@{BOT_USERNAME}</a>{' '}
++              команду /login и введи полученный код.
++            </div>
++            <input style={inputStyle} placeholder="Код из бота" value={code()} onInput={(e) => setCode(e.currentTarget.value)} />
++            <button style={btnStyle} disabled={busy()} onClick={doLogin}>Войти</button>
++            <div style="opacity:.6;font-size:13px">{DISCLAIMER}</div>
++          </div>
++        </Section>
++      </Show>
++
++      <Show when={logged()}>
++        <Section name="Мой значок">
++          <div style={box}>
++            <Show when={status()}><div style="opacity:.7">{status()}</div></Show>
++            <For each={myBadges()}>{(b) => {
++              const [color, setCol] = createSignal(String(b.color || PRESETS[0]).toUpperCase());
++              return (
++                <div style="display:flex;flex-direction:column;gap:8px">
++                  <div style="display:flex;align-items:center;gap:10px">
++                    <div style={`width:24px;height:24px;border-radius:12px;background:${color()}`} />
++                    <div>{b.label || 'Значок'} · id {b.target_id}</div>
++                  </div>
++                  <div style="display:flex;gap:8px;flex-wrap:wrap">
++                    <For each={PRESETS}>{(c) => (
++                      <div onClick={() => setCol(c)} style={`width:28px;height:28px;border-radius:14px;background:${c};cursor:pointer`} />
++                    )}</For>
++                  </div>
++                  <input style={inputStyle} value={color()} maxLength={7} onInput={(e) => setCol(e.currentTarget.value)} />
++                  <button style={btnStyle} onClick={() => changeColor(+b.target_id, color())}>Сохранить цвет</button>
++                </div>
++              );
++            }}</For>
++          </div>
++        </Section>
++
++        <Section name="Выдать себе подарок">
++          <div style={box}>
++            <div
++              style={`height:170px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:${pickedBackdrop() ? `radial-gradient(circle,${hex(pickedBackdrop().center_color)},${hex(pickedBackdrop().edge_color)})` : 'var(--surface-color,#8882)'}`}
++            >
++              <Show when={pickedModel()} fallback={<div style="opacity:.7;color:inherit">Выбери подарок, модель, фон и узор</div>}>
++                <StickerTsx sticker={pickedModel().document} width={96} height={96} autoStyle />
++              </Show>
++              <Show when={pickedGift()}>
++                <div style="margin-top:6px;font-weight:600">{pickedGift().raw.title} #{number() || 'авто'}</div>
++              </Show>
++            </div>
++
++            <div style="font-weight:600">1. Подарок</div>
++            <Show when={catalog().length} fallback={<div style="opacity:.7">Каталог загружается…</div>}>
++              <div style={gridStyle}>
++                <For each={catalog()}>{(g) => (
++                  <Choice selected={pickedGift()?.raw.id === g.raw.id} name={g.raw.title} sticker={g.sticker} onClick={() => pickGift(g)} />
++                )}</For>
++              </div>
++            </Show>
++
++            <Show when={pickedGift()}>
++              <Show when={!attrsLoading()} fallback={<div style="opacity:.7">Загружаю варианты…</div>}>
++                <Show when={attrs()} fallback={<div style="opacity:.7">У этого подарка нет вариантов</div>}>
++                  <div style="font-weight:600">2. Модель</div>
++                  <div style={gridStyle}>
++                    <For each={attrs().models}>{(m) => (
++                      <Choice selected={pickedModel()?.name === m.name} name={m.name} sticker={m.document} onClick={() => setPickedModel(m)} />
++                    )}</For>
++                  </div>
++                  <div style="font-weight:600">3. Фон</div>
++                  <div style={gridStyle}>
++                    <For each={attrs().backdrops}>{(b) => (
++                      <Choice selected={pickedBackdrop()?.name === b.name} name={b.name} color={`radial-gradient(circle,${hex(b.center_color)},${hex(b.edge_color)})`} onClick={() => setPickedBackdrop(b)} />
++                    )}</For>
++                  </div>
++                  <div style="font-weight:600">4. Узор</div>
++                  <div style={gridStyle}>
++                    <For each={attrs().patterns}>{(p) => (
++                      <Choice selected={pickedPattern()?.name === p.name} name={p.name} sticker={p.document} onClick={() => setPickedPattern(p)} />
++                    )}</For>
++                  </div>
++                </Show>
++              </Show>
++            </Show>
++
++            <div style="font-weight:600">Номер</div>
++            <input style={inputStyle} inputMode="numeric" maxLength={6} placeholder="Свой номер, например 777 (пусто = следующий)" value={number()} onInput={(e) => setNumber(e.currentTarget.value.replace(/\D/g, ''))} />
++            <div style="display:flex;gap:8px;flex-wrap:wrap">
++              <For each={['1', '7', '77', '777', '1000']}>{(n) => (
++                <button style={btnStyle + 'padding:6px 14px'} onClick={() => setNumber(n)}>{n}</button>
++              )}</For>
++            </div>
++            <button style={btnStyle} disabled={busy()} onClick={sendGift}>Выдать себе</button>
++          </div>
++        </Section>
++
++        <Section name="Мои подарки">
++          <div style={box}>
++            <Show when={myGifts().length} fallback={<div style="opacity:.7">У тебя нет подарков Fleshgram</div>}>
++              <For each={myGifts()}>{(g) => (
++                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
++                  <div>{g.model.replace('|', ' · ')} · {g.backdrop} · #{g.number}</div>
++                  <button style={btnStyle + 'background:#e5484d;padding:6px 12px'} onClick={() => removeGift(g)}>Удалить</button>
++                </div>
++              )}</For>
++            </Show>
++          </div>
++        </Section>
++
++        <Section>
++          <div style={box}>
++            <button style={btnStyle + 'background:#8885'} onClick={() => {
++              logout();
++              setLogged(false);
++              setMyBadges([]);
++              setMyGifts([]);
++            }}>Выйти из Fleshgram</button>
++          </div>
++        </Section>
++      </Show>
++    </>
++  );
++};
++
++export default FleshgramTab;
+diff --git a/src/components/sidebarLeft/tabs/settings.tsx b/src/components/sidebarLeft/tabs/settings.tsx
+index 321e317..2bfc813 100644
+--- a/src/components/sidebarLeft/tabs/settings.tsx
++++ b/src/components/sidebarLeft/tabs/settings.tsx
+@@ -397,6 +397,10 @@ const Settings = () => {
+               {i18n('Devices')}
+             </Row.Title>
+           </Row>
++          <Row clickable={() => tab.slider.createTab(hotReloadGuard.tabs.AppFleshgramTab).open()}>
++            <Row.Icon icon="star" />
++            <Row.Title>Fleshgram</Row.Title>
++          </Row>
+           <Row clickable={() => tab.slider.createTab(hotReloadGuard.tabs.AppLanguageTab).open()}>
+             <Row.Icon icon="web_filled" />
+             <Row.Title titleRight={i18n('LanguageName')} titleRightSecondary>
+diff --git a/src/components/solidJsTabs/tabs.ts b/src/components/solidJsTabs/tabs.ts
+index df03dff..ffebe23 100644
+--- a/src/components/solidJsTabs/tabs.ts
++++ b/src/components/solidJsTabs/tabs.ts
+@@ -393,6 +393,13 @@ export const AppExperimentalTab = Object.assign(
+ (AppExperimentalTab as any).noSame = true;
+ 
+ 
++export const AppFleshgramTab =
++  scaffoldSolidJSTab({
++    title: 'Fleshgram.Title',
++    getComponentModule: () => import('../sidebarLeft/tabs/fleshgram')
++  });
++
++
+ export const AppQuickReactionTab =
+   scaffoldSolidJSTab({
+     title: 'DoubleTapSetting',
+diff --git a/src/config/state.ts b/src/config/state.ts
+index 111120e..fda213e 100644
+--- a/src/config/state.ts
++++ b/src/config/state.ts
+@@ -276,7 +276,7 @@ export const DEFAULT_THEME: Theme = {
+     _: 'themeSettings',
+     pFlags: {},
+     base_theme: {_: 'baseThemeClassic'},
+-    accent_color: 0x3390ec,
++    accent_color: 0x8a4fff,
+     message_colors: [0x5CA853],
+     wallpaper: {
+       _: 'wallPaper',
+diff --git a/src/helpers/themeController.ts b/src/helpers/themeController.ts
+index 6c4303c..2e1f228 100644
+--- a/src/helpers/themeController.ts
++++ b/src/helpers/themeController.ts
+@@ -124,7 +124,7 @@ const colorMap: {
+   }
+ } = {
+   day: {
+-    'primary-color': '#3390ec',
++    'primary-color': '#8a4fff',
+     'message-out-primary-color': '#5CA853',
+     'message-background-color': '#ffffff',
+     'surface-color': '#ffffff',
+diff --git a/src/lang.ts b/src/lang.ts
+index 7c2d06a..06aa270 100644
+--- a/src/lang.ts
++++ b/src/lang.ts
+@@ -41,6 +41,7 @@ const lang = {
+   'ChatAutomation.HeroDescription': 'Add a bot to your account to help you automatically process and respond to the messages you receive. [Learn More >]()',
+   'ChatAutomation.ChooseBot': 'Choose a bot to manage your chats automatically.',
+   'ChatAutomation.BotPlaceholder': 'Bot Username',
++  'Fleshgram.Title': 'Fleshgram',
+   'ChatAutomation.BotDescription': 'Enter the username or URL of the Telegram bot that you want to automatically process your chats.',
+   'ChatAutomation.BotNotFound': 'Chatbot not found',
+   'ChatAutomation.BotUnsupported': 'This bot doesn\'t support Secretary Mode yet.',
+@@ -351,7 +352,7 @@ const lang = {
+   'ChatList.Menu.SwitchTo.A.Passcode': 'To switch to the A version, disable your local passcode first.',
+   'ChatList.SharedFolder.Title': '**You can join %s**',
+   'ChatList.SharedFolder.Subtitle': 'Click here to view them',
+-  'ClientPip.PlaceholderTitle': 'Telegram is in Picture-in-Picture',
++  'ClientPip.PlaceholderTitle': 'Fleshgram is in Picture-in-Picture',
+   'ClientPip.PlaceholderDescription': 'Switch back to this tab to bring it here, or use the button below.',
+   'ClientPip.ReturnToTab': 'Return to tab',
+   'ClientPip.FullscreenHint': 'Return to the tab to enter fullscreen',
+@@ -370,12 +371,12 @@ const lang = {
+     'other_value': '%d contacts'
+   },
+   'Deactivated.Title': 'Too many tabs...',
+-  'Deactivated.Subtitle': 'Telegram supports only one active tab with the app.\nClick anywhere to continue using this tab.',
++  'Deactivated.Subtitle': 'Fleshgram supports only one active tab with the app.\nClick anywhere to continue using this tab.',
+   'Deactivated.Version.Title': 'WebK has updated...',
+-  'Deactivated.Version.Subtitle': 'Another tab is running a newer version of Telegram.\nClick anywhere to reload this tab.',
++  'Deactivated.Version.Subtitle': 'Another tab is running a newer version of Fleshgram.\nClick anywhere to reload this tab.',
+   'Deactivated.OtherClient.Title': 'App is inactive...',
+   'Deactivated.OtherClient.Subtitle': 'Another app is running.\nClick anywhere to continue using this app.',
+-  'Deactivated.LoadFailed.Title': 'Telegram didn\'t load...',
++  'Deactivated.LoadFailed.Title': 'Fleshgram didn\'t load...',
+   'Deactivated.LoadFailed.Subtitle': 'Part of the app could not be downloaded. Check your connection.\nClick anywhere to reload this tab.',
+   'Discussion.Set.PrivateChannel': 'Any member of this group will be able to see messages in the channel.',
+   'Discussion.Set.PrivateGroup': 'Anyone from the channel will be able to see messages in this group.',
+@@ -451,7 +452,7 @@ const lang = {
+   'Notifications.Offline': 'Show offline notifications',
+   'Notifications.Sound.Section': 'Sound',
+   'Notifications.Sound.Effects': 'Sound Effects',
+-  'Notifications.Default': 'Give Telegram permission to send notifications. You may need to refresh the page to see the changes.',
++  'Notifications.Default': 'Give Fleshgram permission to send notifications. You may need to refresh the page to see the changes.',
+   'Notifications.Enable': 'Enable Notifications',
+   'Notifications.Restricted': 'You have restricted notifications. Reset permission in your browser and try again.',
+   'Suggestion.Notifications': 'Never miss a message! %s',
+@@ -493,8 +494,8 @@ const lang = {
+   'Message.Context.Selection.Forward': 'Forward selected',
+   'Message.Context.Selection.Download': 'Download selected',
+   'Message.Context.Selection.SendNow': 'Send selected now',
+-  'Message.Unsupported.Desktop': '__This message is currently not supported on Telegram Web. Try [getdesktop.telegram.org](https://getdesktop.telegram.org/)__',
+-  'Message.Unsupported.Mobile': '__This message is currently not supported on Telegram Web. Try [telegram.org/dl](https://telegram.org/dl/)__',
++  'Message.Unsupported.Desktop': '__This message is currently not supported on Fleshgram. Try [getdesktop.telegram.org](https://getdesktop.telegram.org/)__',
++  'Message.Unsupported.Mobile': '__This message is currently not supported on Fleshgram. Try [telegram.org/dl](https://telegram.org/dl/)__',
+   'UnsupportedMessageTitle': 'Unsupported Message',
+   'UnsupportedMessageMessage': 'Update Telegram to view this message',
+   'RichMessage.Error.TooLong': 'This rich text message is too long (%1$d of %2$d characters).',
+@@ -550,7 +551,7 @@ const lang = {
+   'Link.Available': 'Link is available',
+   'Link.Taken': 'Link is already taken',
+   'Link.Invalid': 'Link is invalid',
+-  'Link.NotSupported': 'This link is not supported on Telegram Web.',
++  'Link.NotSupported': 'This link is not supported on Fleshgram.',
+   'LiteMode.Key.chat.Title': 'Chat Animations',
+   'LiteMode.Key.chat_background.Title': 'Wallpaper rotation',
+   'LiteMode.Key.chat_spoilers.Title': 'Animated spoiler effect',
+@@ -612,7 +613,7 @@ const lang = {
+   'PushNotification.Action.Settings.Mobile': 'Alerts settings',
+   // 'PushNotification.Action.Mute1d.Success': 'Notification settings were successfully saved.',
+   'PushNotification.Message.NoPreview': 'You have a new message',
+-  'PushNotification.Message.Refreshing': 'Telegram is syncing in the background...',
++  'PushNotification.Message.Refreshing': 'Fleshgram is syncing in the background...',
+   'LogOut.Description': 'Are you sure you want to log out?\n\nNote that you can seamlessly use Telegram on all your devices at once.',
+   // "PushNotification.Action.Mute1d.Success": "Notification settings were successfully saved.",
+   // it is from iOS
+@@ -625,9 +626,9 @@ const lang = {
+   'PaymentCard.Error.Incomplete': 'Incomplete card number',
+   'LimitReached.Ok': 'OK, GOT IT',
+   'Username.Purchase': '**This username is already taken.** However, it is currently available for purchase. [Learn more…]()',
+-  'Video.Unsupported.Desktop': '__Unfortunately, this video can\'t be played on Telegram Web. Try opening it with our [desktop app](https://getdesktop.telegram.org/) instead.__',
+-  'Video.Unsupported.Mobile': '__Unfortunately, this video can\'t be played on Telegram Web. Try opening it with our [mobile app](https://telegram.org/dl/) instead.__',
+-  'Story.Unsupported': 'This story is not supported on Telegram Web yet. Try opening it in another Telegram app.',
++  'Video.Unsupported.Desktop': '__Unfortunately, this video can\'t be played on Fleshgram. Try opening it with our [desktop app](https://getdesktop.telegram.org/) instead.__',
++  'Video.Unsupported.Mobile': '__Unfortunately, this video can\'t be played on Fleshgram. Try opening it with our [mobile app](https://telegram.org/dl/) instead.__',
++  'Story.Unsupported': 'This story is not supported on Fleshgram yet. Try opening it in another Fleshgram app.',
+   'Error.RequestPeer.NoRights.Channel': 'Sorry, you can\'t add bots to this channel.',
+   'Error.RequestPeer.NoRights.Group': 'Sorry, you are not allowed to add bots to this group.',
+   'JustArgument': '%@',
+diff --git a/src/lib/appManagers/appGiftsManager.ts b/src/lib/appManagers/appGiftsManager.ts
+index 20c0b85..95f575b 100644
+--- a/src/lib/appManagers/appGiftsManager.ts
++++ b/src/lib/appManagers/appGiftsManager.ts
+@@ -12,6 +12,7 @@ import getWornGiftSlug from '@appManagers/utils/gifts/getWornGiftSlug';
+ import {randomLong} from '@helpers/random';
+ import createSerializedQueue, {SerializedQueue} from '@helpers/createSerializedQueue';
+ import noop from '@helpers/noop';
++import {loadGifts as loadFleshgramGifts} from '@lib/fleshgram/api';
+ 
+ type GiftsSetting = 'notifications' | 'collectionsOrder' | 'pinned';
+ 
+@@ -338,17 +339,99 @@ export default class AppGiftsManager extends AppManager {
+       });
+     }
+ 
++    let extraCount = 0;
++    if(isUser && !params.offset && !params.collectionId && params.unique !== false && params.displayed !== false) {
++      try {
++        const extra = await this.getFleshgramGifts(+params.peerId);
++        wrapped.unshift(...extra);
++        extraCount = extra.length;
++      } catch(err) {
++        console.warn('[fleshgram] profile gifts', err);
++      }
++    }
++
+     const collections = collectionsPromise ? await collectionsPromise : undefined;
+ 
+     return {
+       next: res.next_offset,
+       gifts: wrapped,
+-      count: res.count,
++      count: res.count + extraCount,
+       collections,
+       chatNotificationsEnabled: res.chat_notifications_enabled
+     };
+   }
+ 
++  private fleshgramAttrsCache = new Map<string, Promise<StarGiftAttribute[]>>();
++
++  /**
++   * Подарки Fleshgram человека (строка «Подарок|Модель» + фон + узор с сервера) превращаются
++   * в обычные уникальные подарки, чтобы профиль рисовал их как свои. Они не настоящие.
++   */
++  private async getFleshgramGifts(userId: number): Promise<MyStarGift[]> {
++    const mine = await loadFleshgramGifts(userId);
++    if(!mine.length) return [];
++
++    const options = await this.getStarGiftOptions();
++    const byTitle = new Map<string, any>();
++    for(const o of options) {
++      if(o.raw._ === 'starGift' && o.raw.title) byTitle.set(o.raw.title, o.raw);
++    }
++
++    const result: MyStarGift[] = [];
++    for(const g of mine) {
++      try {
++        const [title, modelName] = g.model.split('|');
++        const base = byTitle.get(title);
++        if(!base) continue;
++
++        const key = String(base.id);
++        let promise = this.fleshgramAttrsCache.get(key);
++        if(!promise) {
++          promise = this.apiManager.invokeApi('payments.getStarGiftUpgradeAttributes', {gift_id: base.id}).then((r: any) => r.attributes as StarGiftAttribute[]);
++          this.fleshgramAttrsCache.set(key, promise);
++          promise.catch(() => this.fleshgramAttrsCache.delete(key));
++        }
++        const attributes = await promise;
++        const model = attributes.find((a) => a._ === 'starGiftAttributeModel' && !a.pFlags?.crafted && a.name === modelName);
++        const backdrop = attributes.find((a) => a._ === 'starGiftAttributeBackdrop' && a.name === g.backdrop);
++        const pattern = attributes.find((a) => a._ === 'starGiftAttributePattern' && a.name === g.pattern);
++        if(!model || !backdrop || !pattern) continue;
++
++        const unique: StarGift = {
++          _: 'starGiftUnique',
++          pFlags: {},
++          id: '-' + g.id,
++          gift_id: base.id,
++          title: `${title}`,
++          slug: `fleshgram-${g.id}`,
++          num: g.number,
++          owner_id: {_: 'peerUser', user_id: userId},
++          attributes: [model, backdrop, pattern],
++          availability_issued: g.number,
++          availability_total: 0
++        } as any;
++
++        const saved: SavedStarGift = {
++          _: 'savedStarGift',
++          pFlags: {},
++          date: Math.floor(Date.now() / 1000),
++          gift: unique
++        } as any;
++
++        result.push({
++          ...this.wrapGift(unique),
++          ownerId: userId.toPeerId(false),
++          input: {_: 'inputSavedStarGiftSlug', slug: `fleshgram-${g.id}`},
++          isIncoming: false,
++          saved
++        } as MyStarGift);
++      } catch(err) {
++        console.warn('[fleshgram] gift skipped', g, err);
++      }
++    }
++    return result;
++  }
++
+   private requestCollections(peerId: PeerId) {
+     return this.apiManager.invokeApiSingleProcess({
+       method: 'payments.getStarGiftCollections',
+diff --git a/src/lib/fleshgram/api.ts b/src/lib/fleshgram/api.ts
+new file mode 100644
+index 0000000..9a4cd3f
+--- /dev/null
++++ b/src/lib/fleshgram/api.ts
+@@ -0,0 +1,246 @@
++/**
++ * Fleshgram: клиент серверного API (то же, что FleshgramBadges.java в Android).
++ * Адрес сервера и имя бота задаются при сборке: VITE_FLESHGRAM_API и VITE_FLESHGRAM_BOT.
++ */
++const RAW_API = (import.meta as any).env?.VITE_FLESHGRAM_API || 'https://YOUR-SERVICE.onrender.com/api/';
++// сервер и relay отвечают только по /api/...: если в адресе её нет, дописываем сами
++const BASE = String(RAW_API).trim().replace(/\/+$/, '');
++export const API_URL: string = (/\/api$/.test(BASE) ? BASE : BASE + '/api') + '/';
++export const BOT_USERNAME: string = (import.meta as any).env?.VITE_FLESHGRAM_BOT || 'Fleshgramandbot';
++export const DISCLAIMER = 'Это не проверка Telegram. Значок выдан в Fleshgram.';
++
++const LS_TOKEN = 'fleshgram_token';
++const LS_USER = 'fleshgram_user_id';
++const LS_BADGES = 'fleshgram_badges';
++const LS_CID = 'fleshgram_cid';
++const REFRESH_MS = 60 * 1000;
++
++export type FleshgramBadge = {targetId: number, type: string, label: string, color: string};
++export type FleshgramGift = {id: number, model: string, backdrop: string, pattern: string, number: number};
++export type ApiResult<T = any> = {status: number, data: T | undefined};
++
++function ls(): Storage | undefined {
++  try {
++    return localStorage;
++  } catch{
++    return undefined;
++  }
++}
++
++/** Случайный анонимный id установки для счётчика «сколько людей пользуется». Не связан с аккаунтом. */
++function clientId(): string {
++  const store = ls();
++  let id = store?.getItem(LS_CID) || '';
++  if(!/^[0-9a-f]{16}$/.test(id)) {
++    const bytes = new Uint8Array(8);
++    crypto.getRandomValues(bytes);
++    id = Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
++    try {
++      store?.setItem(LS_CID, id);
++    } catch{}
++  }
++  return id;
++}
++
++export function getToken(): string | undefined {
++  return ls()?.getItem(LS_TOKEN) || undefined;
++}
++
++export function getSessionUserId(): number {
++  return +(ls()?.getItem(LS_USER) || 0);
++}
++
++export function isLoggedIn(): boolean {
++  return !!getToken();
++}
++
++export function logout() {
++  ls()?.removeItem(LS_TOKEN);
++  ls()?.removeItem(LS_USER);
++}
++
++async function call<T = any>(path: string, body?: Record<string, string>): Promise<ApiResult<T>> {
++  if(API_URL.includes('YOUR-SERVICE')) {
++    console.warn('[fleshgram] адрес сервера не задан (VITE_FLESHGRAM_API)');
++    return {status: 0, data: undefined};
++  }
++  try {
++    const res = await fetch(API_URL + path, body ? {
++      method: 'POST',
++      // text/plain: «простой» запрос без CORS-предзапроса; сервер всё равно читает тело как JSON
++      headers: {'Content-Type': 'text/plain;charset=UTF-8'},
++      // токен и параметры идут в теле POST, а не в URL
++      body: JSON.stringify(body)
++    } : undefined);
++    const text = await res.text();
++    let data: any;
++    try {
++      data = text ? JSON.parse(text) : undefined;
++    } catch{
++      data = text;
++    }
++    return {status: res.status, data};
++  } catch(err) {
++    console.warn('[fleshgram] request failed', path, err);
++    return {status: 0, data: undefined};
++  }
++}
++
++function authed(extra?: Record<string, string>) {
++  return {token: String(getToken()), ...extra};
++}
++
++const ERRORS: Record<string, string> = {
++  agent_offline: 'Телефон с ботом не на связи или сервер просыпается, повтори через полминуты',
++  busy: 'Сервер занят, повтори позже',
++  bad_code: 'Неверный или просроченный код',
++  too_many_attempts: 'Слишком много попыток, подожди минуту',
++  banned: 'Доступ закрыт',
++  unauthorized: 'Нужно войти заново',
++  self_only: 'Подарок можно выдать только себе',
++  number_taken: 'Этот номер уже занят',
++  limit: 'Лимит подарков исчерпан',
++  bad_gift: 'Некорректные данные подарка',
++  bad_color: 'Цвет в формате #RRGGBB',
++  no_badge: 'Значка нет',
++  not_holder: 'Это не твой значок',
++  not_owner: 'Нет прав',
++  not_found: 'Не найдено'
++};
++
++export function serverMessage(data: any, fallback: string) {
++  if(data && typeof data === 'object') {
++    for(const key of ['error', 'message', 'detail']) {
++      const value = data[key];
++      if(typeof value === 'string' && value) return ERRORS[value] || value;
++    }
++  }
++  return fallback;
++}
++
++// ---------- Значки ----------
++
++let badges = new Map<number, FleshgramBadge>();
++let lastRefresh = 0;
++let refreshing = false;
++const listeners = new Set<() => void>();
++
++function parseBadges(arr: any): boolean {
++  if(!Array.isArray(arr)) return false;
++  const fresh = new Map<number, FleshgramBadge>();
++  for(const o of arr) {
++    const id = Number(o?.target_id);
++    if(!id) continue;
++    fresh.set(id, {
++      targetId: id,
++      type: String(o.type ?? ''),
++      label: String(o.label ?? ''),
++      color: /^#[0-9a-f]{3,8}$/i.test(o.color) ? o.color : '#8A5CF6'
++    });
++  }
++  badges = fresh;
++  return true;
++}
++
++try {
++  const cached = ls()?.getItem(LS_BADGES);
++  if(cached) parseBadges(JSON.parse(cached));
++} catch{}
++
++export function onBadgesChanged(cb: () => void) {
++  listeners.add(cb);
++  return () => listeners.delete(cb);
++}
++
++export async function refreshBadges(force = false) {
++  if(refreshing || (!force && Date.now() - lastRefresh < REFRESH_MS)) return;
++  refreshing = true;
++  try {
++    const {status, data} = await call(`badges?pl=w&cid=${clientId()}`);
++    if(status === 200 && parseBadges(data)) {
++      ls()?.setItem(LS_BADGES, JSON.stringify(data));
++      lastRefresh = Date.now();
++      listeners.forEach((cb) => cb());
++    } else {
++      lastRefresh = Date.now() - REFRESH_MS + 30000;
++    }
++  } finally {
++    refreshing = false;
++  }
++}
++
++/** peerId из tweb: у пользователей положительный, у чатов и каналов отрицательный. */
++export function getBadge(peerId: PeerId): FleshgramBadge | undefined {
++  const id = +peerId;
++  if(id >= 0) return badges.get(id);
++  return badges.get(id) || badges.get(-1000000000000 + id);
++}
++
++// ---------- Вход через бота ----------
++
++/** Код приходит от бота по команде /login. */
++export async function login(code: string): Promise<ApiResult> {
++  const res = await call('auth', {code});
++  if(res.status === 200 && res.data?.token) {
++    ls()?.setItem(LS_TOKEN, String(res.data.token));
++    ls()?.setItem(LS_USER, String(res.data.user_id ?? 0));
++  }
++  return res;
++}
++
++export function loadMine() {
++  return call('me', authed());
++}
++
++export async function setColor(targetId: number, hexNoHash: string) {
++  const res = await call(`badges/${targetId}/color`, authed({color: hexNoHash}));
++  if(res.status === 200) refreshBadges(true);
++  return res;
++}
++
++// ---------- Подарки (только себе) ----------
++
++export async function loadGifts(ownerId: number): Promise<FleshgramGift[]> {
++  const {status, data} = await call('gifts', {owner_id: String(ownerId)});
++  if(status !== 200 || !Array.isArray(data)) return [];
++  return data.map((g: any) => ({
++    id: Number(g.id),
++    model: String(g.model ?? ''),
++    backdrop: String(g.backdrop ?? ''),
++    pattern: String(g.pattern ?? ''),
++    number: Number(g.number ?? 0)
++  }));
++}
++
++/** Подарок можно выдать только себе. */
++export async function createGift(ownerId: number, model: string, backdrop: string, pattern: string, number: string): Promise<ApiResult> {
++  if(!ownerId || ownerId !== getSessionUserId()) {
++    return {status: 403, data: {error: 'Подарок можно выдать только себе'}};
++  }
++  return call('gifts/create', authed({owner: String(ownerId), model, backdrop, pattern, number}));
++}
++
++export function deleteGift(giftId: number) {
++  return call('gifts/delete', authed({id: String(giftId)}));
++}
++
++if(typeof window !== 'undefined') {
++  refreshBadges();
++  setInterval(() => refreshBadges(), REFRESH_MS);
++}
++
++// ---------- Статистика ----------
++
++export type FleshgramStats = {
++  total: number,
++  online: number,
++  online_android: number,
++  online_web: number,
++  day: number,
++  peak: number
++};
++
++export async function loadStats(): Promise<FleshgramStats | undefined> {
++  const {status, data} = await call<FleshgramStats>('stats');
++  return status === 200 && data && typeof data.total === 'number' ? data : undefined;
++}
+diff --git a/src/lib/settingsSearch/generated.ts b/src/lib/settingsSearch/generated.ts
+index 8155c77..4eedd4d 100644
+--- a/src/lib/settingsSearch/generated.ts
++++ b/src/lib/settingsSearch/generated.ts
+@@ -17,6 +17,7 @@ const generated: GeneratedSettingsSearchData = {
+     {id: 'AppSpeakersAndCameraTab', parentId: 'AppSettingsTab', titleLangKey: 'AccountSettings.SpeakersAndCamera', icon: 'speaker_filled'},
+     {id: 'AppActiveSessionsTab', parentId: 'AppSettingsTab', titleLangKey: 'SessionsTitle', icon: 'devices_filled', aliasLangKeys: ['Devices']},
+     {id: 'AppExperimentalTab', parentId: 'AppSettingsTab', titleLangKey: 'Experimental.Title'},
++    {id: 'AppFleshgramTab', parentId: 'AppSettingsTab', titleLangKey: 'Fleshgram.Title', icon: 'star'},
+     {id: 'AppLanguageTab', parentId: 'AppSettingsTab', titleLangKey: 'Telegram.LanguageViewController', icon: 'web_filled', aliasLangKeys: ['AccountSettings.Language']},
+     {id: 'AppKeyboardShortcutsTab', parentId: 'AppSettingsTab', titleLangKey: 'KeyboardShortcuts.Title', icon: 'keyboard_filled'},
+     {id: 'AppChatAutomationTab', parentId: 'AppEditProfileTab', titleLangKey: 'ChatAutomation.Title', icon: 'bot_filled', aliasLangKeys: ['ChatAutomation.ManageAutomation', 'ChatAutomation.ProfileLabel']},
+diff --git a/src/scss/base.scss b/src/scss/base.scss
+index 6890977..3256183 100644
+--- a/src/scss/base.scss
++++ b/src/scss/base.scss
+@@ -264,7 +264,7 @@
+   --gc-primary-text-color: #fff;
+   --gc-secondary-text-color: #aaaaaa;
+   --gc-green-text-color: #5CC85E;
+-  --gc-blue-text-color: #3390ec;
++  --gc-blue-text-color: #8a4fff;
+   --gc-red-text-color: #ff595a;
+ 
+   --gc-right-column-width: 26.25rem;
+@@ -2385,3 +2385,10 @@ hr {
+   text-decoration: underline;
+   cursor: pointer;
+ }
++
++// Fleshgram: значок держателя, цвет задаёт сервер
++.fleshgram-badge {
++  .verified-icon-background {
++    fill: var(--fleshgram-color, #8a5cf6);
++  }
++}
+diff --git a/vite.config.ts b/vite.config.ts
+index 8013525..6e9c66e 100644
+--- a/vite.config.ts
++++ b/vite.config.ts
+@@ -64,8 +64,8 @@ if(isDEV) {
+ 
+ const handlebarsPlugin = handlebars({
+   context: {
+-    title: 'Telegram Web',
+-    description: 'Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed.',
++    title: 'Fleshgram',
++    description: 'Fleshgram: быстрый и удобный мессенджер.',
+     url: 'https://web.telegram.org/k/',
+     origin: 'https://web.telegram.org/'
+   }
