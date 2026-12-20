@@ -43,6 +43,10 @@ jobs:
           git apply ../patchrepo/fleshgram-web.patch
           cp src/langPackLocalVersion.example.ts src/langPackLocalVersion.ts
 
+      - name: Fleshgram theme (black and purple)
+        working-directory: tweb
+        run: python3 ../patchrepo/fleshgram-theme.py
+
       - name: Set api_id / api_hash
         working-directory: tweb
         run: |
@@ -66,6 +70,15 @@ jobs:
         run: |
           pnpm install --frozen-lockfile
           npx vite build
+
+      # в этой версии tweb сборка не копирует public/ (copyPublicDir: false):
+      # без этого нет шрифта иконок (assets/fonts/tgico.*), wasm и прочей статики
+      - name: Copy static files into dist
+        working-directory: tweb/public
+        run: |
+          find . -type f ! -name '*.js' ! -name '*.map' ! -name 'index.html' \
+            -exec cp --parents -n {} ../dist/ \; 2>/dev/null || true
+          ls ../dist/assets/fonts | grep tgico
 
       - uses: actions/upload-pages-artifact@v3
         with:
