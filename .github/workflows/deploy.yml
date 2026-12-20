@@ -14,6 +14,14 @@ concurrency:
   group: pages
   cancel-in-progress: true
 
+env:
+  # Secret: TG_API_ID, Variable: FLESHGRAM_API_URL
+  TG_API_ID: ${{ secrets.TG_API_ID }}
+  VITE_FLESHGRAM_API: ${{ vars.FLESHGRAM_API_URL }}
+  # вписано прямо в файл
+  TG_API_HASH: "9e69c8ed71ab0e9da81951343ff5f045"
+  VITE_FLESHGRAM_BOT: "Fleshgramandbot"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -35,22 +43,26 @@ jobs:
           git apply ../patchrepo/fleshgram-web.patch
           cp src/langPackLocalVersion.example.ts src/langPackLocalVersion.ts
 
+      - name: Set api_id / api_hash
+        working-directory: tweb
+        run: |
+          grep -n -E "^\s*(id|hash):" src/config/app.ts || true
+          sed -i -E "s/^(\s*id:\s*)[0-9]+,/\1${TG_API_ID},/" src/config/app.ts
+          sed -i -E "s/^(\s*hash:\s*)'[0-9a-f]+',/\1'${TG_API_HASH}',/" src/config/app.ts
+          grep -n -E "^\s*(id|hash):" src/config/app.ts || true
+
       - uses: pnpm/action-setup@v4
         with:
           package_json_file: tweb/package.json
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22.24
+          node-version: 22
           cache: pnpm
           cache-dependency-path: tweb/pnpm-lock.yaml
 
       - name: Install and build
         working-directory: tweb
-        env:
-          # адрес сервера и имя бота: Settings -> Secrets and variables -> Actions -> Variables
-          VITE_FLESHGRAM_API: ${{ vars.FLESHGRAM_API_URL }}
-          VITE_FLESHGRAM_BOT: ${{ vars.FLESHGRAM_BOT }}
         run: |
           pnpm install --frozen-lockfile
           npx vite build
