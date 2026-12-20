@@ -1,0 +1,70 @@
+name: Build and deploy Fleshgram Web
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout this repo (patch)
+        uses: actions/checkout@v4
+        with:
+          path: patchrepo
+
+      - name: Clone Telegram Web K
+        run: |
+          git clone https://github.com/morethanwords/tweb.git tweb
+          cd tweb
+          git checkout e37907d
+
+      - name: Apply Fleshgram patch
+        working-directory: tweb
+        run: |
+          git apply ../patchrepo/fleshgram-web.patch
+          cp src/langPackLocalVersion.example.ts src/langPackLocalVersion.ts
+
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: tweb/package.json
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.24
+          cache: pnpm
+          cache-dependency-path: tweb/pnpm-lock.yaml
+
+      - name: Install and build
+        working-directory: tweb
+        env:
+          # адрес сервера и имя бота: Settings -> Secrets and variables -> Actions -> Variables
+          VITE_FLESHGRAM_API: ${{ vars.FLESHGRAM_API_URL }}
+          VITE_FLESHGRAM_BOT: ${{ vars.FLESHGRAM_BOT }}
+        run: |
+          pnpm install --frozen-lockfile
+          npx vite build
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: tweb/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
